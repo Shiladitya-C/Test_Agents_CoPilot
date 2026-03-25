@@ -1,0 +1,103 @@
+Power.no – Client Order Fulfillment Test Execution
+Target URL: https://www.power.no/
+Screenshots saved to: C:\Shilz\Test\test-results\screenshots
+
+
+============================================================
+CLIENT 1: Samsung Galaxy S26 Ultra
+============================================================
+  [Screenshot] C:\Shilz\Test\test-results\screenshots\client1_01_homepage.png
+  TC-PASS: Website loaded successfully
+  [Screenshot] C:\Shilz\Test\test-results\screenshots\client1_02_search_results.png
+  TC-PASS: Search 'Samsung' returned results
+  TC-FAIL: Could not open product page - Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("a:has-text('Samsung')").first
+    - locator resolved to <a fxlayout="row" class="power-black-500-fg" _ngcontent-ng-c2339983018="" fxlayoutalign="space-between start" href="/samsung-galaxy-s26-ultra-1-tb-cobalt-violet/p-4206193/?q=Samsung">…</a>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="coi-banner__summary">…</div> from <div id="cookie-information-template-wrapper">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="coi-banner__summary">…</div> from <div id="cookie-information-template-wrapper">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    52 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div class="coi-banner__summary">…</div> from <div id="cookie-information-template-wrapper">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+  [Screenshot] C:\Shilz\Test\test-results\screenshots\client1_03_product_FAIL.png
+
+============================================================
+CLIENT 2: Samsung Galaxy S26+
+============================================================
+  [Screenshot] C:\Shilz\Test\test-results\screenshots\client2_01_homepage.png
+  TC-PASS: Website loaded successfully
+  [Screenshot] C:\Shilz\Test\test-results\screenshots\client2_02_search_results.png
+  TC-PASS: Search 'Samsung' returned results
+  TC-FAIL: Could not open product page - Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("a:has-text('Samsung')").first
+    - locator resolved to <a fxlayout="row" class="power-black-500-fg" _ngcontent-ng-c2339983018="" fxlayoutalign="space-between start" href="/samsung-galaxy-s26-ultra-1-tb-cobalt-violet/p-4206193/?q=Samsung">…</a>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="coi-banner__summary">…</div> from <div id="cookie-information-template-wrapper">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="coi-banner__summary">…</div> from <div id="cookie-information-template-wrapper">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    55 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div class="coi-banner__summary">…</div> from <div id="cookie-information-template-wrapper">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+  [Screenshot] C:\Shilz\Test\test-results\screenshots\client2_03_product_FAIL.png
+
+============================================================
+CLIENT 3: Apple iPad 11
+============================================================
+  [Screenshot] C:\Shilz\Test\test-results\screenshots\client3_01_homepage.png
+  TC-PASS: Website loaded successfully
+  [Screenshot] C:\Shilz\Test\test-results\screenshots\client3_02_search_results.png
+  TC-PASS: Search 'Apple' returned results
+  TC-FAIL: Could not open product page - Locator.wait_for: Timeout 8000ms exceeded.
+Call log:
+  - waiting for locator("a:has-text('Apple')").first to be visible
+    20 × locator resolved to hidden <a target="_blank" href="https://support.apple.com/en-us/HT1677">Apple</a>
+
+  [Screenshot] C:\Shilz\Test\test-results\screenshots\client3_03_product_FAIL.png
+
+============================================================
+FINAL TEST SUMMARY
+============================================================
+  PASSED : 6
+  FAILED : 3
+
+  Failed steps:
+    - Product page opened
+    - Product page opened
+    - Product page opened
+
+  Screenshots: C:\Shilz\Test\test-results\screenshots
